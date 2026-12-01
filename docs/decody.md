@@ -2,7 +2,7 @@
 
 AI application from Aussie Pus Studio.
 
-Decody translates pet behavior from photos, videos, and audio into understandable human language. It also supports short-form content workflows by helping create subtitles and voice dubbing for clips.
+Decody offers AI-assisted interpretations of short dog and cat videos, with shareable subtitle-style results. These interpretations are for reference and entertainment, not veterinary or behavioural diagnosis.
 
 ## Role
 
@@ -16,13 +16,15 @@ Decody translates pet behavior from photos, videos, and audio into understandabl
 
 - Make pet behavior easier for owners to understand
 - Keep output simple and reusable
-- Support photo, video, and audio input scenarios
-- Prepare short clip localization features
+- Support short video selection and interpretation
+- Provide results and guidance in the selected app language
 
 ## Status
 
-In progress. Source code is private while the product direction is still being shaped.
+Available on the App Store. Source code is private.
 
 ## Related Link
 
 - Aussie Pus Studio: https://aussie-pus.pages.dev/
+- App Store: https://apps.apple.com/au/app/decody/id6772096845
+
